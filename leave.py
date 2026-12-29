@@ -324,6 +324,18 @@ class Entitlement(ModelSQL, ModelView):
         help="The date when this entitlement has been deserved.")
     comment = fields.Text('Comment')
 
+    def get_rec_name(self, name):
+        parts = []
+        if self.employee:
+            parts.append(self.employee.rec_name)
+        if self.date is not None:
+            parts.append(str(self.date))
+        return ' — '.join(parts) or super().get_rec_name(name)
+
+    @classmethod
+    def search_rec_name(cls, name, clause):
+        return [('employee.rec_name', *clause[1:])]
+
 
 class Payment(ModelSQL, ModelView):
     'Employee Leave Payment'
@@ -335,6 +347,18 @@ class Payment(ModelSQL, ModelView):
     date = fields.Date('Date', required=True,
         help="The date this payment is granted.")
     comment = fields.Text('Comment')
+
+    def get_rec_name(self, name):
+        parts = []
+        if self.employee:
+            parts.append(self.employee.rec_name)
+        if self.date is not None:
+            parts.append(str(self.date))
+        return ' — '.join(parts) or super().get_rec_name(name)
+
+    @classmethod
+    def search_rec_name(cls, name, clause):
+        return [('employee.rec_name', *clause[1:])]
     # TODO: Link to supplier invoice or account move
 
 
@@ -486,6 +510,22 @@ class EmployeeSummary(ModelSQL, ModelView):
             payments.hours.cast(cls.paid.sql_type().base).as_('paid'),
             where=(type_.id.in_(leave_types)))
         return query
+
+    def get_rec_name(self, name):
+        parts = []
+        if self.employee:
+            parts.append(self.employee.rec_name)
+        if self.type:
+            parts.append(self.type.rec_name)
+        return ' — '.join(parts) or super().get_rec_name(name)
+
+    @classmethod
+    def search_rec_name(cls, name, clause):
+        operator = 'AND' if clause[1].startswith(('!', 'not ')) else 'OR'
+        return [operator,
+            ('employee.rec_name', *clause[1:]),
+            ('type.rec_name', *clause[1:]),
+            ]
 
 
 class LeaveCalendarContext(ModelView):
