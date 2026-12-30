@@ -455,3 +455,39 @@ msgstr "Pendent"
 msgctxt "view:employee.leave:"
 msgid "Reject"
 msgstr "Refusa"
+
+msgctxt "model:employee.leave,string:"
+msgid "Employee Leave"
+msgstr "Absència d'empleat"
+
+msgctxt "model:employee.leave.calendar.context,string:"
+msgid "Employee Leave Calendar Context"
+msgstr "Context del calendari d’absències"
+
+msgctxt "model:employee.leave.configuration,string:"
+msgid "Employee Leave Configuration"
+msgstr "Configuració absències"
+
+msgctxt "model:employee.leave.configuration.state.color,string:"
+msgid "Employee Leave Configuration State Color"
+msgstr "Configuració dels colors dels estats d’absència"
+
+msgctxt "model:employee.leave.entitlement,string:"
+msgid "Employee Leave Entitlement"
+msgstr "Dret d'empleat"
+
+msgctxt "model:employee.leave.payment,string:"
+msgid "Employee Leave Payment"
+msgstr "Pagament absència d'empleat"
+
+msgctxt "model:employee.leave.period,string:"
+msgid "Employee Leave Period"
+msgstr "Període d'absència d'empleat"
+
+msgctxt "model:employee.leave.summary,string:"
+msgid "Employee Leave Summary"
+msgstr "Resum d'absències d'empleat"
+
+msgctxt "model:employee.leave.type,string:"
+msgid "Employee Leave Type"
+msgstr "Tipus d'absència d'empleat"
