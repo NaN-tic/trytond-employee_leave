@@ -456,3 +456,39 @@ msgstr "Pendiente"
 msgctxt "view:employee.leave:"
 msgid "Reject"
 msgstr "Refusar"
+
+msgctxt "model:employee.leave,string:"
+msgid "Employee Leave"
+msgstr "Ausencia empleado"
+
+msgctxt "model:employee.leave.calendar.context,string:"
+msgid "Employee Leave Calendar Context"
+msgstr "Contexto del calendario de ausencias"
+
+msgctxt "model:employee.leave.configuration,string:"
+msgid "Employee Leave Configuration"
+msgstr "Configuración ausencia"
+
+msgctxt "model:employee.leave.configuration.state.color,string:"
+msgid "Employee Leave Configuration State Color"
+msgstr "Configuración de los colores de los estados de ausencia"
+
+msgctxt "model:employee.leave.entitlement,string:"
+msgid "Employee Leave Entitlement"
+msgstr "Derecho del empleado"
+
+msgctxt "model:employee.leave.payment,string:"
+msgid "Employee Leave Payment"
+msgstr "Pago ausencia empleado"
+
+msgctxt "model:employee.leave.period,string:"
+msgid "Employee Leave Period"
+msgstr "Período ausencia empleado"
+
+msgctxt "model:employee.leave.summary,string:"
+msgid "Employee Leave Summary"
+msgstr "Resumen ausencias empleado"
+
+msgctxt "model:employee.leave.type,string:"
+msgid "Employee Leave Type"
+msgstr "Tipo ausencia empleado"
